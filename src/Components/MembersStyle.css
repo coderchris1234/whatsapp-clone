@@ -1,0 +1,64 @@
+.Memebers_Container{
+    width: 100%;
+    height: 600px;
+    color: #fff;
+    overflow-y: auto;
+    /* background-color: red; */
+}
+.Memebers_Container::-webkit-scrollbar{
+    width: 6px;
+}
+.Memebers_Container::-webkit-scrollbar-thumb {
+  background-color: #999;
+  border-radius: 8px;
+}
+.Memebers_Container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.Memeber_Info{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+   /* background-color: green; */
+    min-width: 300px;
+    gap: 20px;
+    margin-top: 12px;
+}
+.Memeber_Info:hover{
+    background-color: #727171a9;
+    border-radius: 5px;
+    padding: 0px 3px;
+    cursor: pointer;
+}
+
+img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.Memeber_Info_Content{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* background-color: brown; */
+    width: 100%;
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+
+.Memeber_Name_Message{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    /* background-color: brown; */
+}
+.Memeber_Name_Message p {
+  margin: 0;
+  font-size: 15px;
+  margin-bottom: 5px;
+ /* background-color: red; */
+ display: block;
+ /* width: 100%; */
+}

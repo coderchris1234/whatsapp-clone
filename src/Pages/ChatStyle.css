@@ -1,0 +1,50 @@
+.chat_Container{
+    /* width: 30%; */
+    min-width: 400px;
+    height: 100vh;
+    /* background-color: pink; */
+    border-right: 1px solid black;
+}
+.Chat_Header{
+    width: 100%;
+    height: 40px;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+
+    & h3{
+        margin-left: 10px;
+    }
+}
+.Chat_Icons_Header{
+    width: 15%;
+    display: flex;
+    /* background-color: blue; */
+    justify-content: space-around;
+    cursor: pointer;
+}
+.Chat_Header_Search_Container{
+    margin-top: 5px;
+    width: 90%;
+    margin-left: 20px;
+    height: 40px;
+    background-color: #414040;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    color: white;
+    border-bottom: 1px solid white;
+
+    & input{
+        background: transparent;
+        width: 100%;
+        padding: 10px;
+        border: none;
+        outline: none;
+    }
+}
+.Chat_Header_Search_Container:focus{
+    border-bottom: 1px solid green;
+}

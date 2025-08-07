@@ -1,0 +1,43 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0px;
+  width: 100%;
+  height: max-content;
+  background-color: #11111185;
+  /* background-color: rgb(26, 25, 25); */
+  color: #fff;
+}
+.App_Name_Logo {
+  display: flex;
+  align-items: center;
+  /* background-color: pink; */
+  font-size: 0.875rem;
+  gap: 7px;
+  width: 60%;
+  margin-left: 10px;
+  /* margin-top: 10px; */
+  font-weight: 100;
+
+  & .App_Name {
+    font-size: 15px;
+  }
+}
+.Header_Icons {
+  width: 30%;
+  /* height: 20vh; */
+  /* background-color: green; */
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  align-items: center;
+  margin-right: 10px;
+  font-weight: none;
+  cursor: pointer;
+}
+
+.fa-window-minimize{
+  margin-bottom: 10px;
+}
+
